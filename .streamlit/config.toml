@@ -1,0 +1,7 @@
+# Streamlit 主题配置 - 浅绿色有机风格
+[theme]
+primaryColor = "#4CAF50"
+backgroundColor = "#F5FAF5"
+secondaryBackgroundColor = "#E8F5E9"
+textColor = "#2E3B2E"
+font = "sans serif"
